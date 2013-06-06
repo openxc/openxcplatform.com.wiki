@@ -1,0 +1,1 @@
+Shortly I will add a Max32 Setup guide with added links to Bill of Materials for each setup.
