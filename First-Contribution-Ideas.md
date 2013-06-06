@@ -15,3 +15,6 @@ An Android expert? Love Java? See what you can improve in the [Android library](
 A die-hard Pythonista? Help out with the [Python library](https://github.com/openxc/openxc-python)
 
 ## Hardware
+
+Some detailed info on Hardware
+[ChipKIT MAX32](https://github.com/openxc/openxc.github.com/wiki/ChipKIT-MAX32)
