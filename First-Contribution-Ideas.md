@@ -18,4 +18,5 @@ A die-hard Pythonista? Help out with the [Python library](https://github.com/ope
 
 Some detailed info on Hardware
 [ChipKIT MAX32](https://github.com/openxc/openxc.github.com/wiki/ChipKIT-MAX32)
+
 [ChipKIT MAX32 Bluetooth](https://github.com/openxc/openxc.github.com/wiki/ChipKIT-MAX32-Bluetooth)
