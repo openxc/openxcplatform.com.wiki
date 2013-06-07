@@ -6,7 +6,7 @@ Need a source for the metric bolts to connect both the Network Shield and Max32 
 
 Need sizing for spacers
 
-* Parts List - Originally from OpenXCPlatform [site.](http://openxcplatform.com/vehicle-interface/index.html)
+Parts List - Originally from OpenXCPlatform [site.](http://openxcplatform.com/vehicle-interface/index.html)
 
 * Digilent chipKIT Max32 Microcontroller
 
