@@ -13,10 +13,10 @@ OBD-II Male to Breakout Cable
 (4x) Female crimp pins from Pololu
 (1x) Male crimp pin from Pololu
 Shrink tubing
-Rubber cable grommet that fits the OBD-II cable (HomeDepot has a few but they are not quite small enough, adding an additional amount of shrink tubing can make up the difference for this.)
+Rubber cable grommet that fits the OBD-II cable (HomeDepot has a few but they are not quite small enough,
+adding an additional amount of shrink tubing can make up the difference for this.)
 Optional - Enclosure from PacTec
-Optional - Mounting spacers for use with the enclosure (
-
+Optional - Mounting spacers for use with the enclosure (Home Depot has some that fit quite well)
 Tools List
 
 This is a list of the tools needed to assemble the kit.
