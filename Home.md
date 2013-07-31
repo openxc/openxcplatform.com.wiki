@@ -9,3 +9,6 @@ Extra hardware info:
 
 * [ChipKIT MAX32](https://github.com/openxc/openxc.github.com/wiki/ChipKIT-MAX32)
 * [ChipKIT MAX32 Bluetooth](https://github.com/openxc/openxc.github.com/wiki/ChipKIT-MAX32-Bluetooth)
+
+More Fun:
+[Raspberry Pi Data Logger and LCD / RCA interface for CAN Translator](https://github.com/openxc/openxcplatform.com/wiki/Raspberry-Pi-Low-Power-OpenXC-Display)
