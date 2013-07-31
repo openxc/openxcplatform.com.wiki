@@ -1,15 +1,15 @@
 ## Parts required:
 
-Model A or B Raspberry Pi
-Adafruit 16x2 GPIO LCD Display Kit - http://www.adafruit.com/products/1110
-![Adafruit 16x2 GPIO LCD](http://www.adafruit.com/images/medium/1110_MED.jpg)
-SD Card
-USB Serial or Connection to ChipKit Max32 via USB connection **(Make sure not to have both plugged in at the same time or you will overvolt the board!)**
+* Model A or B Raspberry Pi
+* Adafruit 16x2 GPIO LCD Display Kit - http://www.adafruit.com/products/1110
+* ![Adafruit 16x2 GPIO LCD](http://www.adafruit.com/images/medium/1110_MED.jpg)
+* SD Card
+* USB Serial or Connection to ChipKit Max32 via USB connection **(Make sure not to have both plugged in at the same time or you will overvolt the board!)**
 
 ## Optional Parts:
 In place of this, if you wanted to put the Can Translator somewhere out of view:
-Optional - Compatible Bluetooth Dongle
-Optional - 802.11g/n adapter
+* Optional - Compatible Bluetooth Dongle
+* Optional - 802.11g/n adapter
 
 ## Suggestions:
 Once you have these you can assemble based on instructions for the display, and if you have the interior color LEDs you can even match the Adafruit LCD to match your cars interior. 
