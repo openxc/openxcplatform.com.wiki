@@ -19,3 +19,9 @@ In vehicles with My Ford Touch the Audio and RCA out also work but are unavailab
 A few Python Sources are included in the demo, I will work on getting a hack onto this github asap with what I've been able to do so far.
 
 You could use this to sync with a web api for fuel efficiency, tracking, gps data, etc.
+
+One additional thing that I have not tried so far:
+
+Adding a Temperature and Tachometer / GPS coordinates gauge using the following:
+![Adafruit Negative LCD](http://www.adafruit.com/images/medium/st7565negblue_MED.jpg)
+There are some instructions and a few things to get this working, but I think it could be pretty useful when done. There is also a "paper" display that uses low power and could be handy for keeping Battery Voltage statistics or outputting JSON data to Graphite.
