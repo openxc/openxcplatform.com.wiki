@@ -17,7 +17,7 @@ For the cable what I recommend is 2 female OBD-II connectors from Molex wired to
 1. Decide which of the VIs is the transmitter, and which you want test receiving on
 1. Follow the normal build process for the transmitter board in the vi-firmware repository - you can configure it as a "passthrough" build, or any other vehicle build actually, as long as the bus speeds match the ones you are testing. There is only one change - instead of just "make", run "make transmitter". This changes 2 things: it enables the bus in a writable mode and it changes the USB product ID from 1 to 2, so you can address the "transmitter" VI independently from the receiver.
 
-**Preparing the receiver*
+**Preparing the receiver**
 
 Compile the VI firmware for the receiver as usual, but instead of just "make", run "BENCHTEST=1 make". This configures the buses as writable so that your VI under test can ACK the CAN messages. If nobody on the bus ACKs, you will receive nothing. In a car there are usually many other things ACKing, so we can be "listen only".
 
