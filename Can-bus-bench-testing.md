@@ -39,6 +39,6 @@ $ watch -n 0 openxc-control writeraw --usb-product 2 -f raw-can-trace.json
 
 which will cause the command to be run continuously
 
-**Receiving data*
+**Receiving data**
 
 Receive data as usual, as if it was a real car.
