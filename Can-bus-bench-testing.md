@@ -10,7 +10,7 @@ These are some brief notes on how you can use 1 VI to bench test another, by run
     * If one VI is a chipKIT, there are jumpers you can flip to enable 120 ohm resistors on each CAN controller (only one of the VIs needs the resistors)
     * If one VI is a Ford prototype, that has the termination resistors enabled by default on version 1.0. In an updated version that may change, as this is actually a mistake - they should have been only available if you short a solder jumper.
 
-For the cable what I recommend is 2 [female OBD-II connectors from Molex](http://www.digikey.com/product-search/en?mpart=0511151601&vendor=900) wired together with 120ohm resistors crimped directly into one end of the cable (TODO upload a picture of mine). I also recommend including the 12v and a ground wire, and shaving off a little ring of insulation on each at one end of the connector so you can inject bus power and test that as well. Just make sure to offset them by a half inch so they don't short out.
+For the cable what I recommend is 2 [female OBD-II connectors from Molex](http://www.digikey.com/product-search/en?mpart=0511151601&vendor=900) (with the matching [crimp connectors](http://www.digikey.com/product-search/en?mpart=0504208000&vendor=900) and a [crimper](http://www.digikey.com/catalog/en/partgroup/premiumgrade-obd-ii-50420/22595)) wired together with 120ohm resistors crimped directly into one end of the cable (TODO upload a picture of mine). I also recommend including the 12v and a ground wire, and shaving off a little ring of insulation on each at one end of the connector so you can inject bus power and test that as well. Just make sure to offset them by a half inch so they don't short out.
 
 **Preparing the transmitter**
 
