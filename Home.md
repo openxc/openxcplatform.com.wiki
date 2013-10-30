@@ -5,7 +5,7 @@ If you would like to add something to the website (openxcplatform.com), please f
 * [[First Contribution Ideas]]
 * [[CAN Bus Bench Testing]]
 * [[Using the CAN2-2 bus with a VI wired for CAN2-1]]
-
+* [[Android Device Compatibility]]
 
 Extra hardware info:
 
