@@ -1,0 +1,19 @@
+## Ford Reference VI
+
+**Fits**
+
+* Ford Mustang 2009-2013
+
+**Fits but awkward placement**
+
+These models can fit the VI, but the placement may get in the way of the driver.
+
+* Ford Falcon, juts out towards the driver's right leg.
+
+**Doesn't Fit**
+
+These models need an extension cable to connect to the vehicle.
+
+* Fusion Titanium, hits the edge of a knee airbag but can be filed down (https://groups.google.com/forum/#!topic/openxc/VOQKDwOP9qE)
+* Ford Kuga 2013
+* Ford Focus 2009 - VI doesn't fit through door opening
