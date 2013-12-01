@@ -19,6 +19,7 @@ mostly if USB will work.
 * Samsung Galaxy S3 (using Bluetooth or a USB OTG adapter)
 * Samsung Galaxy Note GT-N7000 (using Bluetooth or a USB OTG adapter)
 * Micromax Canvas 2 A110 (using Bluetooth or a USB OTG adapter)
+* Google Nexus 4 (using Bluetooth)
 
 # Android Devices Not Supporting USB
 
