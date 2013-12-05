@@ -3,6 +3,7 @@
 **Fits**
 
 * Ford Mustang 2009-2013
+* Ford Focus (European Version) 2005-2010
 
 **Fits but awkward placement**
 
