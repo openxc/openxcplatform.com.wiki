@@ -6,7 +6,7 @@ If you would like to add something to the website (openxcplatform.com), please f
 * [[CAN Bus Bench Testing]]
 * [[Using the CAN2-2 bus with a VI wired for CAN2-1]]
 * [[Android Device Compatibility]]
-* [[VI Physical Fit Compatibility]] - does the VI fit in my car?
+* [[Vehicle interface physical fit compatibility]] - does the VI fit in my car?
 
 Extra hardware info:
 
