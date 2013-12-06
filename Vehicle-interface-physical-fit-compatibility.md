@@ -18,3 +18,4 @@ These models need an extension cable to connect to the vehicle.
 * Fusion Titanium, hits the edge of a knee airbag but can be filed down (https://groups.google.com/forum/#!topic/openxc/VOQKDwOP9qE)
 * Ford Kuga 2013
 * Ford Focus 2009 - VI doesn't fit through door opening
+* Classic Fiesta - no clearance space between OBD port and OBD port top frame -need an extension cable
