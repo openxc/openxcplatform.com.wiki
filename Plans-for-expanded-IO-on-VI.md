@@ -40,8 +40,11 @@ Implement these first:
 
 Control command 0x83 (will contain all commands, with command name in a JSON field so we can use the same format across USB, UART, network, etc)
 
+* Create / delete diagnostic request (either one time or recurring)
+
 ```
-{"request": {
+{ "command": "diagnostic_request",
+  "request": {
     "bus": 1,                                                                                            
     "id": 1234,                                                                                         
     "mode": 1,                                                                                          
@@ -54,9 +57,58 @@ Control command 0x83 (will contain all commands, with command name in a JSON fie
 
 The `bus+id+mode+pid` key is unique, so if you send a create request with that key twice, it'll overwrite the existing one (i.e. it will change the frequency, the only other parameter). To cancel a recurring request, send this command with the frequency set to 0. This same message should be able to be received from UART, routed to the same code 
 
-* Enable/disable passthrough output for messages and buses, configure properties of each
-* CRUD translated signals on the fly
-* Request a list of available translated signals
+* Enable/disable passthrough output for messages and buses, configure properties of each (actually this will allow configuring all bus properties on the fly
+
+```
+{ "command": "configure_bus",
+  "buses": {
+    "hs": {
+        "controller": 1,
+        "speed": 500000,
+        "raw_can_mode": "unfiltered",
+        "raw_writable": true,
+        "max_message_frequency: 1,
+        "force_send_changed": true,
+        "enabled": false
+    }
+  }
+}
+```
+
+* CRUD translated signals on the fly and messages (For filtered passthrough output)
+
+```
+{ "command": "configure_message",
+  "action": "configure",
+  "message": {
+      "bus": "hs", // TODO should this accept bus number or name?
+      "id": 42,
+      "enabled": true,
+      "max_frequency": 0,
+      "force_send_changed": true,
+      "max_signal_frequency": 0,
+      "force_send_changed_signals": true
+  }
+}
+```
+
+```
+{ "command": "configure_message",
+  "action": "delete",
+  "message": {
+      "bus": "hs",
+      "id": 42
+  }
+}
+```
+
+* Request a list of available translated signals - two modes, one which gives all signal details, one which only gives names and ranges (if known)
+
+This should return the complete configuration - it's up to the receiver to parse out the part they want, be it the buses, messages, signals, diagnostic requests, etc. Want to keep the VI code as simple as possible - we just need a method to convert the entire runtime into a JSON object representing the configuration (it should be identical to the VI firmware config file format!).
+
+```
+{ "command": "get_configuration"}
+```
 
 **Second Pass**
 
