@@ -17,28 +17,18 @@ This page captures the requirements of as many reasonable use cases we could thi
 
 Since over USB we have the option of created separately named bi-direcitonal pipes, we split up the different types of I/O to different endpoints. It's possible we could use different USB configurations, but I think that's harder to switch between without reconnecting to the device.
 
-**Translated Endpoint**
+**OpenXC Data Endpoint**
 
-* Output - translated vehicle data in the [OpenXC message format](https://github.com/openxc/openxc-message-format) 
-* Input - translated vehicle data or [OpenXC-style commands](http://openxcplatform.com/cantranslator/definitions/mappings.html#device-to-vehicle-commands) - these are firewalled by the firmware build, so they may or may not actually get un-translated and written to the CAN bus.
+* Output - translated vehicle data in the [OpenXC message format](https://github.com/openxc/openxc-message-format) and vehicle data in the [OpenXC passthrough message format](https://github.com/openxc/openxc-message-format) intermingled, separated by newlines as usual.
+* Input - translated vehicle data or [OpenXC-style commands](http://openxcplatform.com/cantranslator/definitions/mappings.html#device-to-vehicle-commands) - these are firewalled by the firmware build, so they may or may not actually get un-translated and written to the CAN bus. Also vehicle data in the passthrough format that should be written back to the CAN bus (bus 1 or 2 must be defined in the message).
 
-**Passthrough Endpoint**
+**Done**
 
-* Output - vehicle data in the [OpenXC passthrough message format](https://github.com/openxc/openxc-message-format) 
-* Input - vehicle data in the passthrough format that should be written back to the CAN bus (bus 1 or 2 must be defined in the message)
-
-**ELM327 Endpoint**
-
-* Output - emulated ELM327 output based on whatever commands were sent on the input channel
-* Input - ELM327 commands
-
-**Debug Endpoint**
+**Logging Endpoint**
 
 This is an output-only endpoint - instead of using UART for debug logging messages, send them over this separate endpoint and adapt the openxc-* Python tools to be able to read and cat the log.
 
-**Write Request Status Endpoint**
-
-Not sure I like this - it would make more sense as a response to a control request, but streamed writes will be using bulk transfers.
+**Done**
 
 ### Control Commands
 
@@ -53,8 +43,7 @@ Not sure I like this - it would make more sense as a response to a control reque
     * At registration time, optionally request that the same valued signals be sent or not
     * For updatding frequency or send_same property, just re-register - should update
 * Enable/disable listening for all signals
-* Enable/disable passthrough channel (only effects USB)
-    * Is it necessary to explicitly enable/disable the passthrough? Can we detect if anyone has actually connected to it, i.e. wait for the first bulk IN packet? On the PIC32 we have the recurring issue of blocking waiting for the host to grab the packet, but there really should be an interrupt for that.
+* Enable/disable passthrough output for messages and buses, configure properties of each 
 * Switch to bootloader for reflashing
 
 ## UART
@@ -62,8 +51,10 @@ Not sure I like this - it would make more sense as a response to a control reque
 Since the UART interface only has a single I/O channel, we will implement:
 
 * Different modes to determine what type and format of output is active
-    * Translated mode - same as translated endpoint on USB
-    * Passthrough Mode - same as passthrough endpoint on USB
-    * ELM327 Mode - same as ELM327 endpoint on USB
+    * OpenXC data mode - same as data mode endpoint on USB
+    * ELM327 Mode
+        * Output - emulated ELM327 output based on whatever commands were sent on the input channel
+        * Input - ELM327 commands
 * Special control commands to switch modes and perform other control-related tasks
     * UART should accept the same control commands as USB, albeit in a different format
+    * Switch mode - data mode or ELM327 mode
