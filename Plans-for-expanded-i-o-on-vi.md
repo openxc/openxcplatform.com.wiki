@@ -24,6 +24,8 @@ Since over USB we have the option of created separately named bi-direcitonal pip
 
 **Done**
 
+We need the extend the OpenXC message format to include diagnostic message requests and responses.
+
 **Logging Endpoint**
 
 This is an output-only endpoint - instead of using UART for debug logging messages, send them over this separate endpoint and adapt the openxc-* Python tools to be able to read and cat the log.
@@ -32,18 +34,25 @@ This is an output-only endpoint - instead of using UART for debug logging messag
 
 ### Control Commands
 
+**First Pass**
+
+Implement these first:
+
+* CRUD diagnostic PID requests on the fly
+* Enable/disable passthrough output for messages and buses, configure properties of each
+* CRUD translated signals on the fly
+* Request a list of available translated signals
+
+**Second Pass**
+
 * Switch UART mode
 * Set active CAN message set (i.e. switch between vehicles)
-* CRUD translated signals on the fly
 * Request a list of available signal sets
 * Change the active signal set
-* Request a list of available translated signals
-* Register to receive a certain translated signal
+* Register/unregister to receive a certain translated signal
     * At registration time, optionally put requested frequency
     * At registration time, optionally request that the same valued signals be sent or not
-    * For updatding frequency or send_same property, just re-register - should update
-* Enable/disable listening for all signals
-* Enable/disable passthrough output for messages and buses, configure properties of each 
+    * For updating frequency or send_same property, just re-register - should update
 * Switch to bootloader for reflashing
 
 ## UART
