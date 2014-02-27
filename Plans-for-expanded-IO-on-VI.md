@@ -57,6 +57,10 @@ Control command 0x83 (will contain all commands, with command name in a JSON fie
 
 The `bus+id+mode+pid` key is unique, so if you send a create request with that key twice, it'll overwrite the existing one (i.e. it will change the frequency, the only other parameter). To cancel a recurring request, send this command with the frequency set to 0. This same message should be able to be received from UART, routed to the same code 
 
+**Done**
+
+**Second Pass**
+
 * Enable/disable passthrough output for messages and buses, configure properties of each (actually this will allow configuring all bus properties on the fly
 
 ```
@@ -109,8 +113,6 @@ This should return the complete configuration - it's up to the receiver to parse
 ```
 { "command": "get_configuration"}
 ```
-
-**Second Pass**
 
 * Switch UART mode
 * Set active CAN message set (i.e. switch between vehicles)
