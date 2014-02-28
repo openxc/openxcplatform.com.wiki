@@ -24,4 +24,7 @@ One additional thing that I have not tried so far:
 
 Adding a Temperature and Tachometer / GPS coordinates gauge using the following:
 ![Adafruit Negative LCD](http://www.adafruit.com/images/medium/st7565negblue_MED.jpg)
-There are some instructions and a few things to get this working, but I think it could be pretty useful when done. There is also a "paper" display that uses low power and could be handy for keeping Battery Voltage statistics or outputting JSON data to Graphite.
+
+There are some instructions and a few things to get this working, but I think it could be pretty useful when done. There is also a "paper" display that uses low power and could be handy for keeping Battery Voltage statistics or outputting JSON data to Graphite. One of these would likely be better for a hybrid vehicle, for tracking overall MPG and fuel consumption in a brief small window.
+
+A paper display could also have the added benefit of displaying data after the vehicle is parked, and engine off without using much battery power for the display, this would also be great for an odometer.
