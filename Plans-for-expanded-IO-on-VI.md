@@ -36,28 +36,11 @@ This is an output-only endpoint - instead of using UART for debug logging messag
 
 **First Pass**
 
-Implement these first:
-
 Control command 0x83 (will contain all commands, with command name in a JSON field so we can use the same format across USB, UART, network, etc)
 
 * Create / delete diagnostic request (either one time or recurring)
 
-```
-{ "command": "diagnostic_request",
-  "request": {
-    "bus": 1,                                                                                            
-    "id": 1234,                                                                                         
-    "mode": 1,                                                                                          
-    "pid": 5,                                                                                           
-    "payload": "0x1234"
-  },
-  "frequency": 1
-}
-```
-
-The `bus+id+mode+pid` key is unique, so if you send a create request with that key twice, it'll overwrite the existing one (i.e. it will change the frequency, the only other parameter). To cancel a recurring request, send this command with the frequency set to 0. This same message should be able to be received from UART, routed to the same code 
-
-**Done**
+**Done** - https://github.com/openxc/openxc-message-format/tree/diagnostic
 
 **Second Pass**
 
