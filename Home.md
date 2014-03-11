@@ -8,7 +8,7 @@ If you would like to add something to the website (openxcplatform.com), please f
 * [[Android Device Compatibility]]
 * [[Vehicle interface physical fit compatibility]] - does the VI fit in my car?
 * [[Plans for Expanded IO on VI]]
-
+* [[VI Benchmarking]]
 Extra hardware info:
 
 * [ChipKIT MAX32](https://github.com/openxc/openxc.github.com/wiki/ChipKIT-MAX32)
