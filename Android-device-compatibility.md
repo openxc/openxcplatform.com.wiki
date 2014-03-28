@@ -11,6 +11,7 @@ mostly if USB will work.
   developers. This tablet includes a full-size USB port.
 * Samsung Galaxy Tab 7.7" (Bluetooth working fine, USB OTG unconfirmed as it
   requires an additional Samsung adapter)
+* Nexus 10 (using Bluetooth, USB OTG unconfirmed)
 
 ## Supported Phones
 
