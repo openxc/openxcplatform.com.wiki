@@ -9,6 +9,7 @@ If you would like to add something to the website (openxcplatform.com), please f
 * [[Vehicle interface physical fit compatibility]] - does the VI fit in my car?
 * [[Plans for Expanded IO on VI]]
 * [[VI Benchmarking]]
+* [[Release Procedure]]
 
 Extra hardware info:
 
