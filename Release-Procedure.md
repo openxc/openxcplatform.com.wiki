@@ -89,7 +89,7 @@ the main maven repo
 * Bump the version using [semantic versioning](http://semver.org/) in
    * `CHANGELOG.mkd`
    * `README.mkd`
-   * `src/main.cpp`
+   * `src/config.cpp`
    * `docs/index.rst`
    * `docs/conf.py`
 * Checkout master, merge in next
