@@ -34,22 +34,16 @@ root of the project. You can install Fabric with pip: `pip install fabric`
 
 ## openxc-android
 
+* Checkout master, merge next into master
 * Bump the version using [semantic versioning](http://semver.org/) in
    * `CHANGELOG.mkd`
    * `*/AndroidManifest.xml`
-* Checkout master, merge next into master
-* Run fab release to upload to maven repo
-   * This will add a git tag, use the format `v5.0.1`
-   * This will update the versions in the `pom.xml` files, just answer its prompts
-* Run the script to update the docs: `scripts/updatedocs.sh`
-* Checkout next, merge in master - the version is bumped to the next dev.
-   release by the maven release plugin
-* Go to https://github.com/openxc/openxc-android/releases and promote the tag
-  you just created to a new release - copy and paste the changelog into the
-  description.
-    * TODO merge into private fork which includes Crashlytics API key, then
+   * `*/pom.xml`
+* Run fab release to run tests, tag and make the APK file for the Enabler
+* Checkout next, merge in master - bump to next development version.
+* TODO merge into private fork which includes Crashlytics API key, then
       rebuild
-    * Attach openxc-enabler.apk (from `openxc-android/enabler/target` - you need
+* Attach openxc-enabler.apk (from `openxc-android/enabler/target` - you need
       to manually add the version to the filename) to the release
 
 ## openxc-python
