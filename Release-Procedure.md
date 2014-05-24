@@ -8,11 +8,6 @@ root of the project. You can install Fabric with pip: `pip install fabric`
 ## Required Accounts
 
 * A personal GPG key, one that will be picked up if you run `gpg -s`
-* Sonatype OSS Repo Hosting
-    * New users create an account following [these
-      steps](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide)
-    * Existing owner comments on the repo creation ticket in their JIRA tracker
-      that this new user should have access
 * PyPI
    * New users create an account on [PyPI](https://pypi.python.org/pypi)
    * Existing owner adds the required permission for that user on the package's settings page
@@ -47,16 +42,6 @@ root of the project. You can install Fabric with pip: `pip install fabric`
    * This will add a git tag, use the format `v5.0.1`
    * This will update the versions in the `pom.xml` files, just answer its prompts
 * Run the script to update the docs: `scripts/updatedocs.sh`
-* Go to http://oss.sonatype.org to move the released version from the staging repo to
-the main maven repo
-   * Log in
-   * Click on "Staging Repositories" in the left sidebar
-   * Scroll down until you see the comopenxcplatform-* repo, select it
-   * Click the Content tab and verify the artifacts are all there
-   * Click the Close button at the top of the repos window
-   * If there were no errors, refresh the repositories window and then click
-      "Release" for the openxcplatform repo.
-   * It'll be synced to the main Maven repo within 24 hours
 * Checkout next, merge in master - the version is bumped to the next dev.
    release by the maven release plugin
 * Go to https://github.com/openxc/openxc-android/releases and promote the tag
