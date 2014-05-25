@@ -10,6 +10,7 @@ If you would like to add something to the website (openxcplatform.com), please f
 * [[Plans for Expanded IO on VI]]
 * [[VI Benchmarking]]
 * [[Release Procedure]]
+* [[Android Message Format Expansion]]
 
 Extra hardware info:
 
