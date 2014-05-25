@@ -29,7 +29,7 @@ StreamHandler.parseNextMessage()
     passes the chunk of data to the Formatter for the particular type, which returns a VehicleMessage
 ```
 
-Question here - all Message types must have a common parent if the Formatter.deserialize(...) is going to return something. 
+Question here - all Message types must have a common parent if the Formatter.deserialize(...) is going to return something. I think that is OK - add an abstract function to the common parent to write it out to a Parcel. 
 
 ## VehicleManager / VehicleService
 
