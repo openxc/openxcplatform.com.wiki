@@ -83,5 +83,5 @@ root of the project. You can install Fabric with pip: `pip install fabric`
 * Go to https://github.com/openxc/vi-firmware/releases and promote the tag you
   just created to a new release - copy and paste the changelog into the
   description.
-    * Attach the `opnexc-emulator-firmware-*.zip` from the `releases` directory
+    * Attach the `openxc-vi-firmware-*.zip` from the `releases` directory
       to the release on GitHub
