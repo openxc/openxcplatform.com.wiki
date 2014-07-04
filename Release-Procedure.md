@@ -64,7 +64,7 @@ root of the project. You can install Fabric with pip: `pip install fabric`
 ## vi-firmware
 
 * Make sure you release the Python library first if there are any updates
-* Update `script/pip-requirements.txt` to use released version at PyPI (i.e. the requirement should be `openxc==<latestversion>`)
+* Update `script/bootstrap/pip-requirements.txt` to use released version at PyPI (i.e. the requirement should be `openxc==<latestversion>`)
 * Bump the version using [semantic versioning](http://semver.org/) in
    * `CHANGELOG.mkd`
    * `README.mkd`
