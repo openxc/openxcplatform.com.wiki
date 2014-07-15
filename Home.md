@@ -10,7 +10,11 @@ If you would like to add something to the website (openxcplatform.com), please f
 * [[Plans for Expanded IO on VI]]
 * [[VI Benchmarking]]
 * [[Release Procedure]]
+
+## Development Journal
+
 * [[Android Message Format Expansion]]
+* [[Restoring Dynamic CAN message passthrough in VI]]
 
 Extra hardware info:
 
