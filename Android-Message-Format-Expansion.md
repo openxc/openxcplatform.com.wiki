@@ -30,9 +30,3 @@ of the parts of this are already tested, this is an integration test
 modify enabler to filter on a particular can message, log it                     
                                                                                  
 * does VI support receiving protobuf?   
-
-
-* Convert VehicleManager -> Apps and AbstractQueued... to use EventBus - it's
-not really VehicleMessage specific
-* TODO Android library concepts description on openxcplatform.com is out of date. Need to update and add more diagrams
-* TODO Accept the reality of special functions in the VehicleService for each interface. The coercion of parameters into the 'resource' argument is confusing. Could the Network interface be pulled out to apps?
