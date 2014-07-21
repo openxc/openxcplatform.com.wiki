@@ -52,6 +52,8 @@ root of the project. You can install Fabric with pip: `pip install fabric`
    * `CHANGELOG.mkd`
    * `README.mkd`
    * `openxc/version.py`
+   * `docs/index.rst`
+   * `docs/conf.py`
    * the `GENERATED_CODE_VERSION` in `openxc/generator/coder.py` should match the released version of the vi-firmware repo
 * Checkout master, merge next into master
 * run `fab release`, say yes to the tag and use the format `v0.9.1`
