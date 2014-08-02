@@ -21,6 +21,7 @@ mostly if USB will work.
 * Samsung Galaxy Note GT-N7000 (using Bluetooth or a USB OTG adapter)
 * Micromax Canvas 2 A110 (using Bluetooth or a USB OTG adapter)
 * Google Nexus 4 - LG E960 (using Bluetooth)
+* Moto X
 
 # Android Devices Not Supporting USB
 
