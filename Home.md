@@ -13,7 +13,6 @@ If you would like to add something to the website (openxcplatform.com), please f
 
 ## Development Journal
 
-* [[Android Message Format Expansion]]
 * [[Future Work]]
 * [[Restoring Dynamic CAN message passthrough in VI]]
 
