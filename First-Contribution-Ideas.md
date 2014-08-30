@@ -10,11 +10,15 @@ Find any mistakes or unclear sections on the [OpenXC website](http://openxcplatf
 
 Good at embedded computing? Know C or C++? The [vehicle interface firmware](https://github.com/openxc/cantranslator) could use some love.
 
+Check out the [Kanban board of issues for vi-firmware](https://waffle.io/openxc/vi-firmware) to see which are ready to tackle.
+
 If you're working through the [documentation](http://openxcplatform.com/cantranslator/) and think it could be explained better, or you found a peculiar bug in your setup that you want to help someone else avoid, why not make the change yourself? The documentation for the VI is all [in the repository](https://github.com/openxc/cantranslator/tree/master/docs). The tools you'll learn by making a change are Git, reStructuredText, and the Sphinx documentation engine. 
 
 ### Android Library
 
-An Android expert? Love Java? See what you can improve in the [Android library](https://github.com/openxc/openxc-android)
+An Android expert? Love Java? See what you can improve in the [Android library](https://github.com/openxc/openxc-android).
+
+Check out the [Kanban board of issues for openxc-and](https://waffle.io/openxc/openxc-android) to see which are ready to tackle.
 
 The example Android app (the [vehicle dashboard](https://github.com/openxc/openxc-android/tree/master/examples) is pretty plain - it's just a list of text fields with vehicle data. See what you can do to make it more visually interesting or useful! The tools you'll learn are Git, Android and you'll pick up some UI design skills.
 
@@ -26,7 +30,9 @@ If you love graphs, why not improve the [vehicle data trace visualization](https
 
 ### Python Library
 
-A die-hard Pythonista? Help out with the [Python library](https://github.com/openxc/openxc-python)
+A die-hard Pythonista? Help out with the [Python library](https://github.com/openxc/openxc-python).
+
+Check out the [Kanban board of issues for openxc-python](https://waffle.io/openxc/openxc-python) to see which are ready to tackle.
 
 If you have issues with installation and the [documentation](http://openxcplatform.com/openxc-python/) doesn't help, why not improve it? The docs are all hosted in the [openxc-python repository](https://github.com/openxc/openxc-python/tree/master/docs). Send a pull request with your changes. The tools you'll learn are Git, reStructuredText, the Sphinx documentation engine and Python.
 
