@@ -25,4 +25,4 @@ More Fun:
 [Raspberry Pi Data Logger and LCD / RCA interface for CAN Translator](https://github.com/openxc/openxcplatform.com/wiki/Raspberry-Pi-Low-Power-OpenXC-Display)
 
 ## Ford's Innovate Mobility Series
-* Ford invites software developers across the globe to explore mobility issues and unearth new solutions that will help make mobility accessible and affordable for everyone. Win $210,000+ in prizes with your new or existing mobility software. [Learn more & register to enter today!](http://fordsvl.com/innovatemobility?utm_source=openxcgithub&utm_medium=post&utm_campaign=innovatemobility)
+Ford invites software developers across the globe to explore mobility issues and unearth new solutions that will help make mobility accessible and affordable for everyone. Win $210,000+ in prizes with your new or existing mobility software. [Learn more & register to enter today!](http://fordsvl.com/innovatemobility?utm_source=openxcgithub&utm_medium=post&utm_campaign=innovatemobility)
