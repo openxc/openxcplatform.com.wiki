@@ -37,8 +37,8 @@ root of the project. You can install Fabric with pip: `pip install fabric`
 * Checkout master, merge next into master
 * Bump the version using [semantic versioning](http://semver.org/) in
    * `CHANGELOG.mkd`
-   * `*/AndroidManifest.xml`
    * `*/pom.xml`
+   * (AndroidManifest files will be updated automatically with the version from the pom)
 * Run fab release to run tests, tag and make the APK file for the Enabler
 * Checkout next, merge in master - bump to next development version.
 * TODO merge into private fork which includes Crashlytics API key, then
