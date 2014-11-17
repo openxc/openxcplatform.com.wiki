@@ -39,12 +39,11 @@ root of the project. You can install Fabric with pip: `pip install fabric`
    * `CHANGELOG.mkd`
    * `*/pom.xml`
    * (AndroidManifest files will be updated automatically with the version from the pom)
+* Make sure Bugsnag API key is defined in enabler/res/values/tokens.xml (this file is not committed to Git to keep the key private)
 * Run fab release to run tests, tag and make the APK file for the Enabler
 * Checkout next, merge in master - bump to next development version.
-* TODO merge into private fork which includes Crashlytics API key, then
-      rebuild
-* Attach openxc-enabler.apk (from `openxc-android/enabler/target` - you need
-      to manually add the version to the filename) to the release
+* Attach openxc-enabler-<version>.apk from the `releases directory to the release on GitHub
+* Deploy the openxc-enabler-release-<versoin>.apk to Play
 
 ## openxc-python
 
