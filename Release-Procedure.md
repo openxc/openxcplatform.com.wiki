@@ -42,8 +42,7 @@ root of the project. You can install Fabric with pip: `pip install fabric`
 * Make sure Bugsnag API key is defined in enabler/res/values/tokens.xml (this file is not committed to Git to keep the key private)
 * Run fab release to run tests, tag and make the APK file for the Enabler
 * Checkout next, merge in master - bump to next development version.
-* Attach openxc-enabler-<version>.apk from the `releases directory to the release on GitHub
-* Deploy the openxc-enabler-release-<versoin>.apk to Play
+* Attach openxc-enabler-release-<version>.apk from the `releases` directory to the release on GitHub and deploy it to the Play store
 
 ## openxc-python
 
