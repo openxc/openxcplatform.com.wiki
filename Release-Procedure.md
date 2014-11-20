@@ -42,7 +42,8 @@ root of the project. You can install Fabric with pip: `pip install fabric`
 * Checkout master, merge next into master
 * Run fab release to run tests, tag and make the APK file for the Enabler
 * Checkout next, merge in master - bump to next development version.
-* Attach openxc-enabler-release-<version>.apk from the `releases` directory to the release on GitHub and deploy it to the Play store
+* Attach openxc-enabler-release-<version>.apk from the `releases` directory to the release on GitHub
+* Deploy the same APK to Google Play
 
 ## openxc-python
 
