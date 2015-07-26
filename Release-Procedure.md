@@ -36,17 +36,13 @@ root of the project. You can install Fabric with pip: `pip install fabric`
 
 * Bump the version using [semantic versioning](http://semver.org/) in
    * `CHANGELOG.mkd`
-   * `*/pom.xml`
-   * (AndroidManifest files will be updated automatically with the version from the pom)
-* Run mvn package once for all sub-projects to get the AndroidManifests to update, then commit.
-* Make sure Bugsnag API key is defined in enabler/res/values/tokens.xml (this file is not committed to Git to keep the key private)
+   * `*/build.gradle`
+   * `*/AndroidManifest.xml`
 * Checkout master, merge next into master
-* Run fab release to run tests, tag and make the APK file for the Enabler
+* Run fab release to run test and make a release tag.
+* Push to GitHub - this will release the library to the Maven Central repo, and release the Enabler to the Play store.
 * Checkout next, merge in master - bump to next development version.
-* Confirm APK installs and runs on various emulators (2.3.4, 4.1.1, 4.4.2, 5.0)
-* Confirm openxc-start app works.
 * Attach openxc-enabler-release-<version>.apk from the `releases` directory to the release on GitHub
-* Deploy the same APK to Google Play
 
 ## openxc-python
 
