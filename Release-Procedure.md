@@ -34,15 +34,7 @@ root of the project. You can install Fabric with pip: `pip install fabric`
 
 ## openxc-android
 
-* Bump the version using [semantic versioning](http://semver.org/) in
-   * `CHANGELOG.mkd`
-   * `*/build.gradle`
-   * `*/AndroidManifest.xml`
-* Checkout master, merge next into master
-* Run fab release to run test and make a release tag.
-* Push to GitHub - this will release the library to the Maven Central repo, and release the Enabler to the Play store.
-* Checkout next, merge in master - bump to next development version.
-* Attach openxc-enabler-release-<version>.apk from the `releases` directory to the release on GitHub
+https://github.com/openxc/openxc-android#releasing-the-app-and-library
 
 ## openxc-python
 
