@@ -9,7 +9,8 @@
 
 These models can fit the VI, but the placement may get in the way of the driver.
 
-* Ford Falcon, juts out towards the driver's right leg.
+* Ford Falcon - Juts out towards the driver's right leg.
+* Ford Focus SE 2014 - Juts out towards the driver's left leg. Use care when exiting the vehicle.
 
 **Doesn't Fit**
 
